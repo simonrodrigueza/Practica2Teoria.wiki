@@ -16,8 +16,18 @@ Luego tendrá la opción de terminar gramática o agregar otra producción.
 
 * No permite que la primera producción se defina como landa ($) esto con el fin de evitar que  la gramática este conformada solo por una producción de esa forma.
 
-* Por último, recuerde definir cada uno de los no terminales que agregue al lado derecho, de lo contrario, no será una gramática valida.  
+* Por último, recuerde definir cada uno de los no terminales que agregue al lado derecho, de lo contrario, no será una gramática valida y aparecerá el siguiente mensaje. 
 
+![](https://github.com/simonrodrigueza/Practica2Teoria/blob/master/imagenes/manejoError.png)
 
+## Luego de ingresar toda la gramática, el programa mostrara todos los conjuntos que se realizaron para poder determinar si la gramática es S, Q o LL(1) y tambien dira que tipo de gramática es.
+
+![](https://github.com/simonrodrigueza/Practica2Teoria/blob/master/imagenes/gramaticayconjuntos.png)
+
+![](https://github.com/simonrodrigueza/Practica2Teoria/blob/master/imagenes/conjuntosseleccion.png)
+
+![](https://github.com/simonrodrigueza/Practica2Teoria/blob/master/imagenes/tablaautomata.png)
+
+![](https://github.com/simonrodrigueza/Practica2Teoria/blob/master/imagenes/instruccionesautomata.png)
 
 
