@@ -1,4 +1,4 @@
-## **1. Inicialmente mostrará la siguiente pantalla:**
+## ** Inicialmente mostrará la siguiente pantalla:**
 
 ![](https://github.com/simonrodrigueza/Practica2Teoria/blob/master/imagenes/inicial.png)
 
@@ -38,6 +38,6 @@ Si esta ejecutando el proyecto desde NetBeans, en la consola podrá ver mucho me
 ![](https://github.com/simonrodrigueza/Practica2Teoria/blob/master/imagenes/instruccionesautomata.png)
 
 
-### ### Por último, tendrá la opción de ingresar una nueva gramática o cerrar proyecto. 
+ ### Por último, tendrá la opción de ingresar una nueva gramática o cerrar proyecto. 
 
 
