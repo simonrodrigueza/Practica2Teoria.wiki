@@ -10,6 +10,8 @@ Gramáticas Q son las gramáticas que además de aceptar producciones de la form
 Gramáticas LL(1) son las gramáticas que además de aceptar producciones de la forma S y Q acepta producción de la forma:
 N-> β.
 
+Se debe cumplir, que los conjuntos de selección para las producciones que tienen igual lado izquierdo, sean disyuntos.
+
 ###  **Siendo:**
 
 **N:** Un no terminal.
