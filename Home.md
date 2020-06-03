@@ -19,7 +19,7 @@ N-> β.
 
 ## Para tener en cuenta:
 En nuestro programa.
-* Landa equivale a $.
+* Lambda equivale a $.
 * Fin de secuencia es ~.
 * ▼ el símbolo de pila vacía lo remplazamos por la palabra vacía.
 
