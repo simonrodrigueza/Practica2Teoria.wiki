@@ -1,4 +1,4 @@
-## **1. Inicialmente mostrara la siguiente pantalla:**
+## **1. Inicialmente mostrará la siguiente pantalla:**
 
 ![](https://github.com/simonrodrigueza/Practica2Teoria/blob/master/imagenes/inicial.png)
 
